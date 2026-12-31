@@ -220,7 +220,7 @@ Global flags: `--db`, `--store-branch` (not `test`), `--json`, `--color`, `--no-
 ); [ $? -eq 0 ] && export PATH="$HOME/.local/blood:$PATH" && "$HOME/.local/blood/blood" --version
 ```
 
-Intel macOS: cross-compile only.
+Intel macOS has no prebuilt toolchain; cold-bootstrap from `docs/macos-x64-bootstrap.md`.
 
 ## Where to read next
 

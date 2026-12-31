@@ -13,4 +13,5 @@ For people working on Blood itself. To learn or use the language, start with [`b
 | [`releasing.md`](releasing.md) | Releasing the compiler and the command-line tools |
 | [`targets.md`](targets.md) | Supported `--target` values, outputs and status |
 | [`windows-bootstrap.md`](windows-bootstrap.md) | Building Blood on Windows |
+| [`macos-x64-bootstrap.md`](macos-x64-bootstrap.md) | Building Blood on an Intel Mac |
 | [TLS audit onboarding](../pkg/tls/tls-audit-onboarding.md) | Reviewing `pkg/tls` and `std.crypto` |

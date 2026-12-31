@@ -77,6 +77,7 @@ detect_host() {
   platform=$(uname -sm) || die "failed to detect host platform (uname -sm)"
   case "$platform" in
     "Darwin arm64") printf '%s\n' "macos-arm64" ;;
+    "Darwin x86_64") die "no prebuilt Blood toolchain for $platform; cold-bootstrap from docs/macos-x64-bootstrap.md" ;;
     "Linux x86_64") printf '%s\n' "linux-x86_64" ;;
     "Linux aarch64") printf '%s\n' "linux-arm64" ;;
     *) die "no prebuilt Blood toolchain for $platform (supported: macOS arm64, Linux x86_64, Linux arm64)" ;;
